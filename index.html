@@ -8,85 +8,121 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
-    body { margin: 0; padding: 0; background: #f1f5f9; color: #1e293b; }
+    @page {
+      size: A4 landscape;
+      margin: 7mm;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: #f1f5f9;
+      color: #1e293b;
+      font-family: "Mukta", "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif;
+    }
+
     #sg6MarLpV2Root, #sg6MarLpV2Root * { box-sizing: border-box; }
     #sg6MarLpV2Root {
       width: 100%;
       max-width: 1240px;
       margin: 20px auto;
       padding: 0 10px;
-      font-family: "Mukta", "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif !important;
-      color: #1e293b !important;
+      font-family: "Mukta", "Noto Sans Devanagari", "Nirmala UI", Mangal, sans-serif;
+      color: #1e293b;
       font-size: 1.2rem;
       line-height: 1.55;
     }
+
     #sg6MarLpV2Root .sg6mlpv2-shell { background: #fff; border: 1px solid #e2e8f0; border-radius: 22px; overflow: hidden; box-shadow: 0 18px 38px rgba(15, 23, 42, .08); }
-    #sg6MarLpV2Root .sg6mlpv2-hero { padding: 28px 20px 24px; text-align: center; color: #fff !important; background: linear-gradient(135deg, #0f766e, #1d4ed8 55%, #1e1b4b); }
+    #sg6MarLpV2Root .sg6mlpv2-hero { padding: 28px 20px 24px; text-align: center; color: #fff; background: linear-gradient(135deg, #0f766e, #1d4ed8 55%, #1e1b4b); }
     #sg6MarLpV2Root .sg6mlpv2-brand { display: flex; justify-content: center; align-items: center; gap: 12px; margin-bottom: 8px; }
     #sg6MarLpV2Root .sg6mlpv2-logo { display: flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 14px; background: rgba(255, 255, 255, .16); border: 1px solid rgba(255, 255, 255, .35); font-size: 26px; }
-    #sg6MarLpV2Root .sg6mlpv2-brand h2 { margin: 0 !important; color: #fff !important; font-size: 1.9rem !important; font-weight: 800; }
-    #sg6MarLpV2Root .sg6mlpv2-hero h3 { margin: 0 !important; color: #eef2ff !important; font-size: 1.35rem !important; font-weight: 700; }
+    #sg6MarLpV2Root .sg6mlpv2-brand h2 { margin: 0; color: #fff; font-size: 1.9rem; font-weight: 800; }
+    #sg6MarLpV2Root .sg6mlpv2-hero h3 { margin: 0; color: #eef2ff; font-size: 1.35rem; font-weight: 700; }
     #sg6MarLpV2Root .sg6mlpv2-tags { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    #sg6MarLpV2Root .sg6mlpv2-tag { padding: 5px 13px; border-radius: 999px; background: rgba(0, 0, 0, .22); border: 1px solid rgba(255, 255, 255, .28); color: #fff !important; font-size: .9rem; font-weight: 700; }
+    #sg6MarLpV2Root .sg6mlpv2-tag { padding: 5px 13px; border-radius: 999px; background: rgba(0, 0, 0, .22); border: 1px solid rgba(255, 255, 255, .28); color: #fff; font-size: .9rem; font-weight: 700; }
+
     #sg6MarLpV2Root .sg6mlpv2-work { padding: 24px; background: #f8fafc; }
     #sg6MarLpV2Root .sg6mlpv2-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     #sg6MarLpV2Root .sg6mlpv2-card { background: #fff; border: 1px solid #cbd5e1; border-radius: 16px; padding: 16px 18px; box-shadow: 0 4px 8px rgba(15, 23, 42, .03); }
     #sg6MarLpV2Root .sg6mlpv2-full { grid-column: 1 / -1; }
-    #sg6MarLpV2Root .sg6mlpv2-label { display: flex; align-items: center; gap: 9px; margin-bottom: 9px; font-weight: 800; font-size: 1.05rem; color: #0f172a !important; }
-    #sg6MarLpV2Root .sg6mlpv2-step { padding: 2px 9px; border-radius: 8px; background: #dbeafe; color: #1e40af !important; font-size: .85rem; font-weight: 800; }
-    #sg6MarLpV2Root .sg6mlpv2-control { width: 100%; padding: 10px 13px; border: 2px solid #cbd5e1; border-radius: 10px; background: #fff !important; color: #0f172a !important; font: 600 1.02rem inherit; }
+    #sg6MarLpV2Root .sg6mlpv2-label { display: flex; align-items: center; gap: 9px; margin-bottom: 9px; font-weight: 800; font-size: 1.05rem; color: #0f172a; }
+    #sg6MarLpV2Root .sg6mlpv2-step { padding: 2px 9px; border-radius: 8px; background: #dbeafe; color: #1e40af; font-size: .85rem; font-weight: 800; }
+    #sg6MarLpV2Root .sg6mlpv2-control { width: 100%; padding: 10px 13px; border: 2px solid #cbd5e1; border-radius: 10px; background: #fff; color: #0f172a; font: 600 1.02rem inherit; }
     #sg6MarLpV2Root .sg6mlpv2-control:focus { outline: none; border-color: #1d4ed8; box-shadow: 0 0 0 3px rgba(29, 78, 216, .15); }
+
     #sg6MarLpV2Root .sg6mlpv2-modeTabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-    #sg6MarLpV2Root .sg6mlpv2-tabBtn { padding: 11px 14px; border: 2px solid #cbd5e1; border-radius: 12px; background: #f8fafc; color: #1e293b !important; font: 700 1rem inherit; cursor: pointer; transition: .2s; text-align: center; }
+    #sg6MarLpV2Root .sg6mlpv2-tabBtn { padding: 11px 14px; border: 2px solid #cbd5e1; border-radius: 12px; background: #f8fafc; color: #1e293b; font: 700 1rem inherit; cursor: pointer; transition: .2s; text-align: center; }
     #sg6MarLpV2Root .sg6mlpv2-tabBtn:hover { border-color: #1d4ed8; background: #eff6ff; }
-    #sg6MarLpV2Root .sg6mlpv2-tabBtn.sg6mlpv2-active { background: linear-gradient(135deg, #0f766e, #1d4ed8) !important; color: #fff !important; border-color: transparent; box-shadow: 0 4px 12px rgba(29, 78, 216, .22); }
+    #sg6MarLpV2Root .sg6mlpv2-tabBtn.sg6mlpv2-active { background: linear-gradient(135deg, #0f766e, #1d4ed8); color: #fff; border-color: transparent; box-shadow: 0 4px 12px rgba(29, 78, 216, .22); }
+
     #sg6MarLpV2Root .sg6mlpv2-lesson-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; flex-wrap: wrap; }
     #sg6MarLpV2Root .sg6mlpv2-catTabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
-    #sg6MarLpV2Root .sg6mlpv2-catBtn { padding: 5px 13px; border: 1px solid #94a3b8; border-radius: 20px; background: #fff; color: #1e293b !important; font: 700 .9rem inherit; cursor: pointer; }
-    #sg6MarLpV2Root .sg6mlpv2-catBtn.sg6mlpv2-catOn { background: #1d4ed8 !important; color: #fff !important; border-color: #1d4ed8; }
-    #sg6MarLpV2Root .sg6mlpv2-selectall { padding: 7px 13px; border: 0; border-radius: 9px; background: #334155 !important; color: #fff !important; font: 700 .92rem inherit; cursor: pointer; }
+    #sg6MarLpV2Root .sg6mlpv2-catBtn { padding: 5px 13px; border: 1px solid #94a3b8; border-radius: 20px; background: #fff; color: #1e293b; font: 700 .9rem inherit; cursor: pointer; }
+    #sg6MarLpV2Root .sg6mlpv2-catBtn.sg6mlpv2-catOn { background: #1d4ed8; color: #fff; border-color: #1d4ed8; }
+    #sg6MarLpV2Root .sg6mlpv2-selectall { padding: 7px 13px; border: 0; border-radius: 9px; background: #334155; color: #fff; font: 700 .92rem inherit; cursor: pointer; }
+
     #sg6MarLpV2Root .sg6mlpv2-lessons { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
-    #sg6MarLpV2Root .sg6mlpv2-lesson { display: flex; gap: 9px; align-items: flex-start; padding: 9px 11px; background: #f8fafc !important; border: 1px solid #cbd5e1; border-radius: 10px; cursor: pointer; font-size: .96rem !important; font-weight: 700 !important; line-height: 1.4; color: #0f172a !important; opacity: 1 !important; visibility: visible !important; }
-    #sg6MarLpV2Root .sg6mlpv2-lesson span { color: #0f172a !important; display: inline !important; visibility: visible !important; }
-    #sg6MarLpV2Root .sg6mlpv2-lesson:hover { background: #eff6ff !important; border-color: #93c5fd; }
+    #sg6MarLpV2Root .sg6mlpv2-lesson { display: flex; gap: 9px; align-items: flex-start; padding: 9px 11px; background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 10px; cursor: pointer; font-size: .96rem; font-weight: 700; line-height: 1.4; color: #0f172a; }
+    #sg6MarLpV2Root .sg6mlpv2-lesson:hover { background: #eff6ff; border-color: #93c5fd; }
     #sg6MarLpV2Root .sg6mlpv2-lesson input { width: 18px; height: 18px; margin-top: 3px; accent-color: #1d4ed8; flex-shrink: 0; }
-    #sg6MarLpV2Root .sg6mlpv2-badge { display: inline-block !important; padding: 1px 6px; border-radius: 5px; font-size: .76rem !important; font-weight: 800 !important; margin-right: 4px; }
-    #sg6MarLpV2Root .sg6mlpv2-bGadya { background: #dbeafe !important; color: #1e40af !important; }
-    #sg6MarLpV2Root .sg6mlpv2-bPadya { background: #fce7f3 !important; color: #9d174d !important; }
+    #sg6MarLpV2Root .sg6mlpv2-badge { display: inline-block; padding: 1px 6px; border-radius: 5px; font-size: .76rem; font-weight: 800; margin-right: 4px; }
+    #sg6MarLpV2Root .sg6mlpv2-bGadya { background: #dbeafe; color: #1e40af; }
+    #sg6MarLpV2Root .sg6mlpv2-bPadya { background: #fce7f3; color: #9d174d; }
+
     #sg6MarLpV2Root .sg6mlpv2-actions { margin-top: 18px; padding: 16px; background: #fff; border: 1px solid #cbd5e1; border-radius: 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
-    #sg6MarLpV2Root .sg6mlpv2-btn { width: 100%; padding: 12px; border: 0; border-radius: 10px; color: #fff !important; font: 800 1.02rem inherit; cursor: pointer; transition: .2s; box-shadow: 0 5px 12px rgba(15, 23, 42, .11); }
+    #sg6MarLpV2Root .sg6mlpv2-btn { width: 100%; padding: 12px; border: 0; border-radius: 10px; color: #fff; font: 800 1.02rem inherit; cursor: pointer; transition: .2s; box-shadow: 0 5px 12px rgba(15, 23, 42, .11); }
     #sg6MarLpV2Root .sg6mlpv2-btn:hover:not(:disabled) { transform: translateY(-2px); filter: brightness(1.06); }
     #sg6MarLpV2Root .sg6mlpv2-btn:disabled { opacity: .5; cursor: not-allowed; }
-    #sg6MarLpV2Root .sg6mlpv2-generate { background: linear-gradient(135deg, #7c3aed, #5b21b6) !important; }
-    #sg6MarLpV2Root .sg6mlpv2-preview { background: #2563eb !important; }
-    #sg6MarLpV2Root .sg6mlpv2-print { background: #059669 !important; }
+    #sg6MarLpV2Root .sg6mlpv2-generate { background: linear-gradient(135deg, #7c3aed, #5b21b6); }
+    #sg6MarLpV2Root .sg6mlpv2-preview { background: #2563eb; }
+    #sg6MarLpV2Root .sg6mlpv2-print { background: #059669; }
+
     #sg6MarLpV2Root .sg6mlpv2-status { display: none; margin-top: 14px; padding: 10px 14px; border-radius: 10px; font-size: 1rem; font-weight: 700; text-align: center; }
     #sg6MarLpV2Root .sg6mlpv2-ok { display: block; background: #dcfce7; color: #166534; border: 1px solid #86efac; }
     #sg6MarLpV2Root .sg6mlpv2-warn { display: block; background: #fef3c7; color: #92400e; border: 1px solid #fcd34d; }
+
     #sg6MarLpV2Root .sg6mlpv2-previewArea { display: none; padding: 24px; background: #e2e8f0; border-top: 1px solid #cbd5e1; overflow-x: auto; }
     #sg6MarLpV2Root .sg6mlpv2-previewBar { max-width: 297mm; margin: 0 auto 14px; display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
-    #sg6MarLpV2Root .sg6mlpv2-miniTab { padding: 7px 16px; border: 2px solid #94a3b8; border-radius: 50px; background: #fff; color: #1e293b !important; font: 700 .95rem inherit; cursor: pointer; }
-    #sg6MarLpV2Root .sg6mlpv2-miniTab.sg6mlpv2-active { background: #0f766e !important; color: #fff !important; border-color: #0f766e; }
-    #sg6MarLpV2Root .sg6mlpv2-sheet { width: 277mm; min-height: 190mm; margin: 0 auto 24px; padding: 10mm 11mm 16mm; background: #fff; color: #000 !important; box-shadow: 0 10px 30px rgba(0, 0, 0, .15); font-size: 13.5px; line-height: 1.45; position: relative; border: 2.5px solid #000; outline: 1px solid #000; outline-offset: -5px; page-break-after: always; }
-    #sg6MarLpV2Root .sg6mlpv2-sheet:last-child { page-break-after: auto; }
-    #sg6MarLpV2Root .sg6mlpv2-docHeader { text-align: center; border-bottom: 2px solid #000; padding-bottom: 6px; margin-bottom: 8px; }
-    #sg6MarLpV2Root .sg6mlpv2-school { font-size: 18.5px; font-weight: 800; margin: 0; color: #000 !important; }
-    #sg6MarLpV2Root .sg6mlpv2-subTitle { font-size: 15px; font-weight: 800; margin: 2px 0 6px; color: #000 !important; }
-    #sg6MarLpV2Root .sg6mlpv2-metaGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px 10px; text-align: left; font-size: 12.5px; font-weight: 700; padding: 6px 8px; background: #f8fafc; border: 1px solid #334155; border-radius: 4px; margin-top: 5px; color: #000 !important; }
-    #sg6MarLpV2Root .sg6mlpv2-objBox { border: 1px solid #000; padding: 6px 10px; margin: 7px 0 8px; background: #fff; font-size: 12.8px; color: #000 !important; }
-    #sg6MarLpV2Root .sg6mlpv2-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 5px; }
-    #sg6MarLpV2Root .sg6mlpv2-table th, #sg6MarLpV2Root .sg6mlpv2-table td { border: 1px solid #000; padding: 5px 6px; vertical-align: top; word-wrap: break-word; color: #000 !important; font-size: 12.3px; }
+    #sg6MarLpV2Root .sg6mlpv2-miniTab { padding: 7px 16px; border: 2px solid #94a3b8; border-radius: 50px; background: #fff; color: #1e293b; font: 700 .95rem inherit; cursor: pointer; }
+    #sg6MarLpV2Root .sg6mlpv2-miniTab.sg6mlpv2-active { background: #0f766e; color: #fff; border-color: #0f766e; }
+
+    #sg6MarLpV2Root .sg6mlpv2-sheet {
+      width: 283mm;
+      min-height: 192mm;
+      margin: 0 auto 24px;
+      padding: 8mm 9mm 14mm;
+      background: #fff;
+      color: #000;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+      font-size: 12.5px;
+      line-height: 1.42;
+      position: relative;
+      border: 2px solid #000;
+      outline: 1px solid #000;
+      outline-offset: -5px;
+      page-break-after: always;
+      break-after: page;
+    }
+    #sg6MarLpV2Root .sg6mlpv2-sheet:last-child { page-break-after: auto; break-after: auto; }
+    #sg6MarLpV2Root .sg6mlpv2-docHeader { text-align: center; border-bottom: 2px solid #000; padding-bottom: 5px; margin-bottom: 7px; }
+    #sg6MarLpV2Root .sg6mlpv2-school { font-size: 17.5px; font-weight: 800; margin: 0; color: #000; }
+    #sg6MarLpV2Root .sg6mlpv2-subTitle { font-size: 14px; font-weight: 800; margin: 2px 0 5px; color: #000; }
+    #sg6MarLpV2Root .sg6mlpv2-metaGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 8px; text-align: left; font-size: 11.8px; font-weight: 700; padding: 5px 7px; background: #f8fafc; border: 1px solid #334155; border-radius: 4px; margin-top: 4px; color: #000; }
+    #sg6MarLpV2Root .sg6mlpv2-objBox { border: 1px solid #000; padding: 5px 9px; margin: 6px 0 7px; background: #fff; font-size: 12px; color: #000; }
+    #sg6MarLpV2Root .sg6mlpv2-table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 4px; }
+    #sg6MarLpV2Root .sg6mlpv2-table th, #sg6MarLpV2Root .sg6mlpv2-table td { border: 1px solid #000; padding: 4px 5px; vertical-align: top; word-wrap: break-word; overflow-wrap: break-word; color: #000; font-size: 11.5px; }
     #sg6MarLpV2Root .sg6mlpv2-table th { background: #e2e8f0; font-weight: 800; text-align: center; }
-    #sg6MarLpV2Root .sg6mlpv2-stageTag { display: inline-block; padding: 1px 6px; border: 1px solid #000; border-radius: 3px; background: #f1f5f9; font-weight: 800; font-size: 11.5px; margin-bottom: 3px; }
-    #sg6MarLpV2Root .sg6mlpv2-dateBox { font-size: 11.5px; font-weight: 700; line-height: 2.1; }
-    #sg6MarLpV2Root .sg6mlpv2-reflSpace { height: 26px; border-bottom: 1px dotted #64748b; margin-top: 4px; }
-    #sg6MarLpV2Root .sg6mlpv2-signRow { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 24px; padding-top: 14px; border-top: 1.5px solid #000; font-size: 13px; font-weight: 800; color: #000 !important; }
-    #sg6MarLpV2Root .sg6mlpv2-signCol { text-align: center; min-width: 200px; }
-    #sg6MarLpV2Root .sg6mlpv2-signLine { height: 38px; border-bottom: 1.5px solid #000; margin-bottom: 5px; }
-    #sg6MarLpV2Root .sg6mlpv2-wsTitle { text-align: center; font-size: 16px; font-weight: 800; text-decoration: underline; margin: 6px 0 10px; }
-    #sg6MarLpV2Root .sg6mlpv2-wsQ { margin: 8px 0 5px; font-size: 14px; font-weight: 700; }
-    #sg6MarLpV2Root .sg6mlpv2-wsLine { height: 24px; border-bottom: 1px dotted #555; margin: 4px 0 9px 14px; }
-    #sg6MarLpV2Root .sg6mlpv2-watermark { position: absolute; right: 11px; bottom: 6px; font-size: 10px; color: rgba(0, 0, 0, .45) !important; font-style: italic; font-weight: 800; letter-spacing: .4px; pointer-events: none; }
+    #sg6MarLpV2Root .sg6mlpv2-stageTag { display: inline-block; padding: 1px 5px; border: 1px solid #000; border-radius: 3px; background: #f1f5f9; font-weight: 800; font-size: 10.8px; margin-bottom: 2px; }
+    #sg6MarLpV2Root .sg6mlpv2-dateBox { font-size: 10.8px; font-weight: 700; line-height: 2; }
+    #sg6MarLpV2Root .sg6mlpv2-reflSpace { height: 22px; border-bottom: 1px dotted #64748b; margin-top: 3px; }
+    #sg6MarLpV2Root .sg6mlpv2-signRow { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 20px; padding-top: 12px; border-top: 1.5px solid #000; font-size: 12.2px; font-weight: 800; color: #000; }
+    #sg6MarLpV2Root .sg6mlpv2-signCol { text-align: center; min-width: 190px; }
+    #sg6MarLpV2Root .sg6mlpv2-signLine { height: 34px; border-bottom: 1.5px solid #000; margin-bottom: 4px; }
+    #sg6MarLpV2Root .sg6mlpv2-wsTitle { text-align: center; font-size: 15px; font-weight: 800; text-decoration: underline; margin: 6px 0 9px; }
+    #sg6MarLpV2Root .sg6mlpv2-wsQ { margin: 7px 0 4px; font-size: 13px; font-weight: 700; }
+    #sg6MarLpV2Root .sg6mlpv2-wsLine { height: 23px; border-bottom: 1px dotted #555; margin: 3px 0 8px 14px; }
+    #sg6MarLpV2Root .sg6mlpv2-watermark { position: absolute; right: 10px; bottom: 5px; font-size: 9.5px; color: rgba(0, 0, 0, .45); font-style: italic; font-weight: 800; letter-spacing: .4px; pointer-events: none; }
 
     @media (max-width: 900px) {
       #sg6MarLpV2Root .sg6mlpv2-lessons { grid-template-columns: 1fr 1fr; }
@@ -97,6 +133,76 @@
       #sg6MarLpV2Root .sg6mlpv2-modeTabs,
       #sg6MarLpV2Root .sg6mlpv2-lessons { grid-template-columns: 1fr; }
       #sg6MarLpV2Root .sg6mlpv2-full { grid-column: auto; }
+    }
+
+    /* Native Mobile & Desktop A4 Landscape Print Styles */
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      html, body {
+        width: 100% !important;
+        margin: 0 !important;
+        padding: 0 !important;
+        background: #fff !important;
+        color: #000 !important;
+      }
+
+      #sg6MarLpV2Root {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+
+      #sg6MarLpV2Root .sg6mlpv2-shell {
+        border: 0 !important;
+        border-radius: 0 !important;
+        box-shadow: none !important;
+        overflow: visible !important;
+        background: #fff !important;
+      }
+
+      #sg6MarLpV2Root .sg6mlpv2-hero,
+      #sg6MarLpV2Root .sg6mlpv2-work,
+      #sg6MarLpV2Root .sg6mlpv2-previewBar {
+        display: none !important;
+      }
+
+      #sg6MarLpV2Root .sg6mlpv2-previewArea {
+        display: block !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        border: 0 !important;
+        background: #fff !important;
+        overflow: visible !important;
+      }
+
+      #sg6MarLpV2Root .sg6mlpv2-sheet {
+        width: 100% !important;
+        min-height: 186mm !important;
+        margin: 0 !important;
+        padding: 7mm 8mm 13mm !important;
+        box-shadow: none !important;
+        border: 2px solid #000 !important;
+        outline: 1px solid #000 !important;
+        outline-offset: -5px !important;
+        page-break-after: always !important;
+        break-after: page !important;
+      }
+
+      #sg6MarLpV2Root .sg6mlpv2-sheet:last-child {
+        page-break-after: auto !important;
+        break-after: auto !important;
+      }
+
+      #sg6MarLpV2Root .sg6mlpv2-table tr,
+      #sg6MarLpV2Root .sg6mlpv2-signRow {
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
+      }
     }
   </style>
 </head>
@@ -168,7 +274,7 @@
       <div class="sg6mlpv2-actions">
         <button type="button" id="sg6mlpv2Generate" class="sg6mlpv2-btn sg6mlpv2-generate">📄 पाठ टाचण तयार करा</button>
         <button type="button" id="sg6mlpv2Preview" class="sg6mlpv2-btn sg6mlpv2-preview" disabled>👁️ Preview पाहा</button>
-        <button type="button" id="sg6mlpv2Print" class="sg6mlpv2-btn sg6mlpv2-print" disabled>🖨️ Print / Save as PDF</button>
+        <button type="button" id="sg6mlpv2Print" class="sg6mlpv2-btn sg6mlpv2-print" disabled>🖨️ Print / Save as PDF (Landscape)</button>
       </div>
       <div id="sg6mlpv2Status" class="sg6mlpv2-status"></div>
     </section>
@@ -602,7 +708,7 @@
       previewArea.style.display = "block";
       btnPrev.disabled = false;
       btnPrint.disabled = false;
-      msg(sel.length + " घटकांचे 5E पाठ टाचण यशस्वीरीत्या तयार झाले आहे. Print / Save PDF करा.", true);
+      msg(sel.length + " घटकांचे 5E पाठ टाचण यशस्वीरीत्या तयार झाले आहे. Print / Save PDF करा (Landscape).", true);
       setTimeout(function () {
         try { previewArea.scrollIntoView({ behavior: "smooth", block: "start" }); }
         catch (err) { previewArea.scrollIntoView(); }
@@ -622,23 +728,16 @@
     });
 
     btnPrint.addEventListener("click", function () {
-      if (!current) { alert("प्रथम पाठ टाचण तयार करा."); return; }
-      var pCss = "@page{size:A4 landscape;margin:7mm}*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}html,body{margin:0;padding:0;background:#fff;color:#000;font-family:'Mukta','Noto Sans Devanagari','Nirmala UI',Mangal,sans-serif;font-size:12px;line-height:1.4}.sg6mlpv2-sheet{width:100%;min-height:186mm;padding:7mm 8mm 13mm;background:#fff;position:relative;border:2px solid #000;outline:1px solid #000;outline-offset:-5px;page-break-after:always}.sg6mlpv2-sheet:last-child{page-break-after:auto}.sg6mlpv2-docHeader{text-align:center;border-bottom:2px solid #000;padding-bottom:5px;margin-bottom:7px}.sg6mlpv2-school{font-size:16.5px;font-weight:800;margin:0}.sg6mlpv2-subTitle{font-size:13.5px;font-weight:800;margin:2px 0 5px}.sg6mlpv2-metaGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px 8px;text-align:left;font-size:11.5px;font-weight:700;padding:5px 7px;background:#f8fafc;border:1px solid #334155;border-radius:3px}.sg6mlpv2-objBox{border:1px solid #000;padding:5px 8px;margin:6px 0;font-size:11.8px}.sg6mlpv2-table{width:100%;border-collapse:collapse;table-layout:fixed;margin-top:4px}.sg6mlpv2-table th,.sg6mlpv2-table td{border:1px solid #000;padding:4px 5px;vertical-align:top;word-wrap:break-word;font-size:11.2px}.sg6mlpv2-table th{background:#e2e8f0;font-weight:800;text-align:center}.sg6mlpv2-table tr{break-inside:avoid}.sg6mlpv2-stageTag{display:inline-block;padding:1px 5px;border:1px solid #000;border-radius:3px;background:#f1f5f9;font-weight:800;font-size:10.5px}.sg6mlpv2-dateBox{font-size:10.5px;font-weight:700;line-height:1.95}.sg6mlpv2-reflSpace{height:20px;border-bottom:1px dotted #64748b;margin-top:3px}.sg6mlpv2-signRow{display:flex;justify-content:space-between;align-items:flex-end;margin-top:18px;padding-top:10px;border-top:1.5px solid #000;font-size:12px;font-weight:800}.sg6mlpv2-signCol{text-align:center;min-width:185px}.sg6mlpv2-signLine{height:34px;border-bottom:1.5px solid #000;margin-bottom:4px}.sg6mlpv2-wsTitle{text-align:center;font-size:14.5px;font-weight:800;text-decoration:underline;margin:5px 0 8px}.sg6mlpv2-wsQ{margin:7px 0 4px;font-size:12.8px;font-weight:700}.sg6mlpv2-wsLine{height:22px;border-bottom:1px dotted #555;margin:3px 0 8px 12px}.sg6mlpv2-watermark{position:absolute;right:9px;bottom:5px;font-size:9px;color:rgba(0,0,0,.45);font-style:italic;font-weight:800;letter-spacing:.4px}";
-      var fr = document.createElement("iframe");
-      fr.style.cssText = "position:fixed;right:0;bottom:0;width:0;height:0;border:0";
-      document.body.appendChild(fr);
-      var doc = fr.contentWindow.document;
-      doc.open();
-      doc.write('<!DOCTYPE html><html lang="mr"><head><meta charset="UTF-8"><title>इयत्ता 6 वी मराठी 5E पाठ टाचण - SmartGuruji</title><link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;600;700;800&display=swap" rel="stylesheet"><style>' + pCss + '</style></head><body>' + paperWrap.innerHTML + '</body></html>');
-      doc.close();
+      if (!current) {
+        alert("प्रथम पाठ टाचण तयार करा.");
+        return;
+      }
+      var originalTitle = document.title;
+      document.title = "Class-6-Marathi-5E-Lesson-Plan-SmartGuruji";
+      window.print();
       setTimeout(function () {
-        try {
-          fr.contentWindow.focus();
-          fr.contentWindow.print();
-        } finally {
-          setTimeout(function () { fr.remove(); }, 2000);
-        }
-      }, 600);
+        document.title = originalTitle;
+      }, 1500);
     });
   }
 
